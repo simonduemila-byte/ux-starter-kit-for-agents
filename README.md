@@ -1,8 +1,8 @@
 # UX starter kit for agents
 
-Undici skill scritte a mano per far lavorare un agente IA (Claude Code, Cursor, Codex, Hermes o simili) come un consulente UX su siti che vendono: e-commerce e siti di servizi. In italiano, pensate per parlare con il titolare del sito, non con un designer.
+Tredici skill scritte a mano dal [Web designer freelance Simone Apicella](https://simoneapicella.it/) per far lavorare un agente IA (Claude Code, Cursor, Codex, Hermes o simili) come un consulente UX su siti che vendono: e-commerce e siti di servizi. In italiano, pensate per parlare con il titolare del sito, non con un designer.
 
-*Eleven handmade Agent Skills that turn an AI agent into a UX consultant for e-commerce and service websites. Written in Italian.*
+*Thirteen handmade Agent Skills that turn an AI agent into a UX consultant for e-commerce and service websites. Written in Italian.*
 
 Le skill nascono dentro l'agente UX di [Bansoo](https://bansoo.it). Qui sono in versione generica: non dipendono da nessun prodotto.
 
@@ -32,6 +32,8 @@ Le regole che valgono ovunque:
 | `ux-struttura-pagina` | Wireframe scritto di una scheda prodotto o di una pagina servizio, pensato per il telefono |
 | `page-cro` | Conversione di una pagina: proposta, titolo, bottoni, fiducia, obiezioni, attrito, testi alternativi |
 | `form-cro` | Moduli: quanti campi, quali, in che ordine, errori, moduli a più passi |
+| `ux-revisione-testi` | Revisione dei testi: voce, promesse che reggono «come lo so?», italiano scritto, coerenza fra le pagine, modulo di contatto |
+| `ux-revisione-accessibilita` | Accessibilità oltre i controlli automatici: testi alternativi, ordine di lettura, fuoco, errori dei moduli, colore, link, contrasto |
 | `ux-leggi-percezione` | Gestalt, Von Restorff, attenzione selettiva, estetica e usabilità: «non si nota», «è confuso» |
 | `ux-leggi-scelte` | Hick, Miller, carico cognitivo, chunking, Tesler: «troppe scelte», «troppo testo» |
 | `ux-leggi-interazione` | Fitts, Doherty, Jakob, Postel, flusso: «da telefono non si tocca», «è lento», «voglio un design originale» |
@@ -74,5 +76,10 @@ Le `description` contengono le frasi con cui le persone chiedono davvero aiuto (
 ## Fonti
 
 - Le schede delle leggi UX riprendono i concetti di [Laws of UX](https://lawsofux.com) di Jon Yablonski: riscritte per i siti che vendono, non tradotte. Ogni scheda cita la pagina d'origine.
+- WCAG 2.2 del W3C per i criteri di accessibilità; studio Deque (2021) sulla copertura dei test automatici.
 - Scala di gravità di Jakob Nielsen; dati sul checkout del Baymard Institute; soglie dei Core Web Vitals di Google; contrasto WCAG 2.x AA.
 - `page-cro` e `form-cro` prendono nome e impostazione dalle skill omonime della raccolta *marketingskills* di Corey Haines, riscritte in italiano e adattate ai negozi online e ai siti di servizi.
+
+## Autore
+
+Metodo e skill: [Web designer freelance Simone Apicella](https://simoneapicella.it/).
